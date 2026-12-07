@@ -42,6 +42,6 @@ describe("target-local runner resolution", () => {
   });
 
   it("reads the target coverage-provider version", () => {
-    expect(resolvePackageVersion(root, "@vitest/coverage-v8")).toBe("4.1.10");
+    expect(resolvePackageVersion(root, "@vitest/coverage-v8")).toBe("4.1.12");
   });
 });
